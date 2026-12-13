@@ -1,5 +1,7 @@
 # Flask + PostgreSQL with Docker Compose
 
+LinkedIn: https://lnkd.in/p/d6-DKA83
+
 A small multi-container web app built as the final hands-on project for Class 5 (Creating and Optimizing Dockerfile). A Flask app counts page visits and stores them in PostgreSQL. The count survives container restarts because the database lives in a Docker volume.
 
 ## What this project demonstrates
