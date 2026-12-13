@@ -1,0 +1,19 @@
+cat > .gitignore << 'EOF'
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# Secrets and local config
+.env
+
+# Volume backups
+*.tar.gz
+
+# Editor and OS files
+.vscode/
+.idea/
+*.swp
+.DS_Store
+EOF
