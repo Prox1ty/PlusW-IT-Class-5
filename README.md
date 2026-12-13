@@ -55,6 +55,17 @@ docker compose up -d
 
 The visit count continues from where it was. Using `docker compose down -v` would delete the volume and reset the count.
 
+## Screenshots
+
+**App running in the browser**
+<img width="1678" height="1048" alt="app-running" src="https://github.com/user-attachments/assets/58497ad0-6a0e-463a-982c-a39e71bc0e0c" />
+
+**Persistence test:** the count continues after `docker compose down` and `up -d`
+<img width="1678" height="1048" alt="persistence-test" src="https://github.com/user-attachments/assets/e275a482-9049-486d-8f79-8a5a457d2fa9" />
+
+**Both services running**
+<img width="840" height="1002" alt="compose-ps" src="https://github.com/user-attachments/assets/ac9b1a9e-d8d6-4cee-ab98-7424408a7658" />
+
 ## Useful commands
 
 | Command | Purpose |
